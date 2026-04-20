@@ -1,7 +1,0 @@
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\bin\Debug\DocumentosFactoryMethod.exe.config
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\bin\Debug\DocumentosFactoryMethod.exe
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\bin\Debug\DocumentosFactoryMethod.pdb
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\obj\Debug\DocumentosFactoryMethod.csproj.AssemblyReference.cache
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\obj\Debug\DocumentosFactoryMethod.csproj.CoreCompileInputs.cache
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\obj\Debug\DocumentosFactoryMethod.exe
-C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\DocumentosFactoryMethod\DocumentosFactoryMethod\obj\Debug\DocumentosFactoryMethod.pdb
